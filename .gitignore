@@ -1,0 +1,17 @@
+# Logic: Ignore environment secrets and python system files
+
+# Secrets & Config
+.env
+growth_log.csv
+
+# Python environments & caches
+__pycache__/
+venv/
+*.py[cod]
+
+# Shell scripts (optional, if they contain local paths)
+# code_dumper.sh
+
+# OS specific
+.DS_Store
+Thumbs.db
